@@ -1,6 +1,6 @@
 # Darsh Mishra | Personal Portfolio
 
-**Academic Interests · Independent Projects · Mathematics · Physics · Research**
+**Academic Interests · Independent Projects · Mathematics · Physics · Technology · Research**
 
 A personal academic portfolio documenting my educational journey, intellectual interests, achievements, independent projects, and continued exploration across mathematics, science, technology, and sport.
 
@@ -12,37 +12,77 @@ A personal academic portfolio documenting my educational journey, intellectual i
 
 This website serves as a central record of my academic development, interests, accomplishments, and independent work.
 
-As an Integrated Programme student at Victoria School, Singapore, I am particularly interested in mathematical reasoning, scientific thinking, problem-solving, and exploring ideas beyond the standard school curriculum.
+As an Integrated Programme student at Victoria School, Singapore, I am particularly interested in mathematical reasoning, scientific thinking, problem-solving, programming, and exploring ideas beyond the standard school curriculum.
 
 The portfolio brings together different aspects of my development, including academic achievements, extracurricular experiences, technical skills, and projects that reflect my curiosity and willingness to engage with challenging ideas.
 
 Rather than serving solely as a collection of accomplishments, it documents an ongoing process of learning, experimentation, intellectual exploration, and personal development.
 
-## Academic Interests
+---
 
-My academic interests span several interconnected disciplines.
+## Academic and Personal Interests
 
-### Mathematics
+My interests span several interconnected academic, technical, and extracurricular disciplines.
+
+### Pure Mathematics
+
 - Number theory and mathematical structures
 - Algebra, polynomials, and inequalities
 - Combinatorics and probability
 - Euclidean geometry
 - Sequences and mathematical patterns
 - Calculus and mathematical analysis
-- Proof, logical reasoning, and problem-solving
+- Set theory and functions
+- Linear algebra and graph theory
+- Abstract mathematical concepts and structures
+- Mathematical proof, logical reasoning, and problem-solving
+- Olympiad mathematics and advanced mathematical theory
+- Independent mathematical study and the development of original ideas
 
 ### Physics
+
 - Classical mechanics
 - Motion, forces, and physical systems
 - Mathematical modelling
 - Scientific principles and quantitative reasoning
 - The relationship between mathematical theory and physical phenomena
+- Applying mathematical reasoning to understand the physical world
 
-### Technology and Computing
-- Programming and computational thinking
-- Digital development
-- Applying technical knowledge to practical projects
-- Exploring the relationship between technology and problem-solving
+### Programming and Computer Science
+
+- **Python** — General-purpose programming, problem-solving, automation, and computational thinking
+- Programming fundamentals and object-oriented programming
+- Algorithms and data structures
+- Computational problem-solving
+- Logical reasoning and algorithmic thinking
+- Exploring practical applications of programming
+
+### Web Development
+
+- **HTML5** — Webpage structure and semantic markup
+- **CSS3** — Styling, layouts, and responsive design
+- **JavaScript** — Interactive functionality and dynamic web experiences
+- **Bootstrap 5** — Responsive interface development
+- Website architecture and multi-page development
+- User interface design and accessibility
+- Building, maintaining, and improving personal web projects
+
+### Cricket
+
+- Competitive cricket and team participation
+- Leg-spin bowling, including leg-break variations and the topspinner
+- Bowling strategy, tactical awareness, and match analysis
+- Batting and all-round development
+- Teamwork, discipline, and competitive performance
+
+### Independent Learning and Research
+
+- Exploring concepts beyond the standard school curriculum
+- Independent mathematical study and mathematical writing
+- Scientific inquiry and analytical thinking
+- Research, investigation, and structured problem-solving
+- Developing projects that connect academic knowledge with practical applications
+- Examining ideas, formulating questions, and evaluating possible solutions
 
 ---
 
@@ -117,6 +157,7 @@ The entry received **1st Place** in the competition.
 **Country Represented:** Republic of South Africa  
 **Event:** Victoria Model United Nations · 2026  
 **Topic:** Combating Transnational Drug Trafficking  
+**Committee:** United Nations Office on Drugs and Crime (UNODC)  
 **Document:** Position Paper
 
 Participation in Victoria Model United Nations 2026 as a delegate in the United Nations Office on Drugs and Crime (UNODC), representing the Republic of South Africa.
@@ -170,17 +211,23 @@ Its structure is intended to progress from foundational concepts towards more ad
 | **Research & Projects** | Six featured projects and areas of independent exploration |
 | **Contact** | Contact information |
 
+---
+
 ## Technical Implementation
 
 The website is developed using standard web technologies:
 
-- **HTML5** — Semantic structure and page content
-- **CSS3** — Styling, layout, and responsive presentation
-- **JavaScript** — Interactive functionality
-- **Bootstrap 5** — Responsive layout components
-- **Google Fonts** — Typography
+| Technology | Application |
+|---|---|
+| HTML5 | Semantic structure and webpage content |
+| CSS3 | Styling, layouts, and responsive presentation |
+| JavaScript | Interactive functionality and dynamic behaviour |
+| Bootstrap 5 | Responsive layout components |
+| Google Fonts | Typography |
 
 The website is hosted through **GitHub Pages**.
+
+---
 
 ## Repository Structure
 
@@ -199,23 +246,3 @@ darsh-portfolio/
 ├── script.js
 │
 └── darsh.png
-```
-
-*The repository structure may evolve as the website is updated.*
-
-## Continuing Development
-
-This portfolio is an evolving project. Its content and presentation will develop alongside my academic progress, independent study, and future initiatives.
-
-Future updates may include additional projects, expanded documentation, new areas of mathematical and scientific exploration, and further reflections on academic development.
-
-The objective is to maintain a structured and accessible record of work undertaken, ideas explored, skills developed, and questions pursued.
-
----
-
-**Darsh Mishra**  
-Integrated Programme Student  
-Victoria School  
-Singapore
-
-*Personal Academic Portfolio · Independent Projects · Ongoing Development*
