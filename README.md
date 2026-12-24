@@ -238,7 +238,6 @@ darsh-portfolio/
 ├── about.html
 ├── education.html
 ├── achievements.html
-├── skills.html
 ├── research.html
 ├── contact.html
 │
